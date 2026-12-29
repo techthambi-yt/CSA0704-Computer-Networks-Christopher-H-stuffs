@@ -1,0 +1,7 @@
+Active desktops: 28
+Offered Mbps: 84
+Minimum Mbps: 120.0
+Shared Mbps per user: 3.571
+100 Mbps utilisation: 84.0 %
+1000 Mbps utilisation: 8.4 %
+Python 3.12.14
